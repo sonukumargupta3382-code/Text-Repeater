@@ -1,0 +1,9 @@
+{
+  "name": "Text Repeater Pro",
+  "description": "A professional tool to quickly repeat text strings as many times as you need, with custom separators and instant copy functionality.",
+  "requestFramePermissions": [
+    "clipboard-read",
+    "clipboard-write"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
